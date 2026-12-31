@@ -1,0 +1,8 @@
+{
+  "count": 30,
+  "mean_coverage": 0.5793650793650793,
+  "citation_rate": 1.0,
+  "flagged_hallucination_rate": 0.0,
+  "median_latency": 60.90178539999761,
+  "p95_latency": 81.48216619994491
+}

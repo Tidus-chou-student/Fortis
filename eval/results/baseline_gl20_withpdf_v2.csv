@@ -1,0 +1,314 @@
+id,question,difficulty,source,answer,latency,coverage,citation,hallucination_flag,error
+QA-001,"According to GL20, what is the effective date of the Guideline?",easy,GL20,"Based on the provided excerpts from GL20.pdf, the effective date of the Guideline is not explicitly mentioned. However, I can provide some context and guidance from the relevant framework controls.
+
+The Insurance Authority's Guideline on Cybersecurity (GL20) is a non-statutory guideline that provides a structured assessment framework (CRAF) for authorized insurers to evaluate their inherent risk and maturity level of their cybersecurity measures. As mentioned in Section 3.4 of GL20, this Guideline does not have the force of law and should not be interpreted in a way that would override the provision of any law.
+
+Regarding the effective date, I would recommend that the insurer consult with the Insurance Authority or seek professional advice to determine the effective date of the Guideline, as this information is not explicitly stated in the provided excerpts.
+
+However, I can suggest that the insurer should review and update their cybersecurity measures in accordance with the CRAF, as outlined in Section 4.1 of GL20. This includes conducting a risk-based approach to assess their inherent risk and maturity level of their cybersecurity measures, as recommended in Section 1.2.6 of GL20.
+
+**Remediation:**
+
+1. Consult with the Insurance Authority or seek professional advice to determine the effective date of the Guideline.
+2. Review and update the insurer's cybersecurity measures in accordance with the CRAF, as outlined in Section 4.1 of GL20.
+3. Conduct a risk-based approach to assess their inherent risk and maturity level of their cybersecurity measures, as recommended in Section 1.2.6 of GL20.
+
+**Severity:** Informational
+
+**Framework Control:** GL20, Section 3.4; CRAF, Section 4.1; GDPR Art. 5 (lawfulness, fairness, transparency); NIST_800-53 PM-9 (risk management strategy)",104.08559080003761,0.0,True,False,
+QA-002,"According to GL20, under which section of the Insurance Ordinance is the Guideline issued?",easy,GL20,"According to the provided excerpts from GL20.pdf, the Guideline is issued by the Insurance Authority (""IA"") pursuant to section 133 of the Insurance Ordinance (Cap. 41) (""the Ordinance"").
+
+This information is found in the Introduction section of GL20.pdf, specifically in section 1.1 (page 3).
+
+Therefore, the answer is:
+
+The Guideline is issued under section 133 of the Insurance Ordinance (Cap. 41).
+
+This is a Low severity question as it is a straightforward reference to the provided document.",62.723783100023866,1.0,True,False,
+QA-003,"Under GL20, which types of authorized insurers are excluded from the application of the Guideline?",easy,GL20,"Based on the provided excerpts from GL20.pdf, the following types of authorized insurers are excluded from the application of the Guideline:
+
+1. Captive insurers (Section 1.2.1 in the CRAF, and Section 3.1 of GL20.pdf)
+2. Marine mutual insurers (Section 1.2.1 in the CRAF, and Section 3.1 of GL20.pdf)
+3. Lloyd's (Section 3.2 of GL20.pdf)
+4. Special purpose insurers (Section 3.2 of GL20.pdf)
+5. Insurers which have ceased insurance underwriting or accepting new insurance business in Hong Kong and are in the course of running off their insurance liabilities (Section 3.2 of GL20.pdf)
+
+These exclusions are in line with the requirements of the Ordinance and other relevant Ordinances, as mentioned in Section 3.3 of GL20.pdf.
+
+Rating: Informational
+
+Justification: This is a clarification of the scope of the GL20 Guideline, which does not impact the overall cybersecurity posture of the excluded insurers.
+
+Remediation: None required, as this is an informational clarification of the Guideline's scope.",85.36825880000833,1.0,True,False,
+QA-004,"According to GL20, what is a 'system malfunction'?",easy,GL20,"According to GL20, a ""system malfunction"" is defined as a failure of any of an authorized insurer's critical systems caused by cyber risk. (Refer to GL20.pdf — chunk 5, page 6, section 5).
+
+This concept is closely related to the idea of a ""relevant incident"" in GL20, which is a system malfunction or cybersecurity incident that has a severe and widespread impact on an authorized insurer's operations or materially impacts the insurer's service to its existing or potential policy holders. (Refer to GL20.pdf — chunk 4, page 81, section g).
+
+In the context of cybersecurity, a system malfunction can be considered a type of security incident that requires prompt attention and remediation to prevent further damage or compromise. This is in line with the Incident Response and Recovery Preparation (Domain 5) and Analysis, Mitigation, and Restoration (Domain 5.2) controls in GL20, which emphasize the importance of identifying, containing, and eradicating cyber security incidents, as well as restoring systems to their intended state. (Refer to GL20.pdf — chunk 75, page 77, section 5.1.2 and 5.2).
+
+In terms of framework controls, the concept of a system malfunction is related to the idea of a ""system failure"" in the OWASP Top 10:2025 (A02:2025), which highlights the importance of setting up systems, applications, or cloud services correctly from a security standpoint to prevent avoidable weaknesses. (Refer to OWASP_TOP10 A02:2025).
+
+Severity: High
+
+Justification: A system malfunction can have severe and widespread impacts on an authorized insurer's operations or materially impact the insurer's service to its existing or potential policy holders.
+
+Remediation:
+
+1. Implement regular system monitoring and logging to detect potential system malfunctions.
+2. Conduct regular penetration testing and vulnerability scanning to identify and address potential security weaknesses.
+3. Develop and implement incident response and recovery plans to quickly respond to and contain system malfunctions.
+4. Regularly update and patch systems, applications, and cloud services to prevent exploitation of known vulnerabilities.
+5. Implement security headers, access controls, and other security measures to prevent unauthorized access to systems and data.",108.76530460000504,1.0,True,False,
+QA-005,"Under GL20, who should endorse the cybersecurity strategy and framework of an authorized insurer?",easy,GL20,"According to GL20, the cybersecurity strategy and framework of an authorized insurer should be endorsed by the Board of the insurer (Section 5.1). This is consistent with the governance requirements outlined in Section 6.1 of GL20, which states that the Board should hold overall responsibility for cybersecurity controls and ensure accountability within the insurer.
+
+This requirement is also aligned with the NIST Cybersecurity Framework (CSF) ID.RA control, which states that the organization should understand the cybersecurity risk to itself, its assets, and individuals (NIST CSF 2.0, Feb 2024). In this case, the Board's endorsement of the cybersecurity strategy and framework demonstrates their understanding of the organization's cybersecurity risk and their commitment to managing it.
+
+Therefore, the answer is: The Board of the insurer should endorse the cybersecurity strategy and framework.
+
+Severity: High
+Justification: The Board's endorsement of the cybersecurity strategy and framework is a critical control that ensures accountability and oversight within the insurer. Failure to comply with this requirement could lead to inadequate cybersecurity measures and increased risk to the organization.
+
+Remediation: The Board should review and endorse the cybersecurity strategy and framework, ensuring that it is tailored to mitigate relevant cyber risks and commensurate with the nature, size, and complexity of the business. The Board should also ensure that the cybersecurity strategy and framework are regularly reviewed and updated to reflect changes in the business environment and external cyber risk landscape.",97.15131939994171,1.0,True,False,
+QA-006,"According to GL20, how often should insurers test all elements of their cybersecurity framework at a minimum?",easy,GL20,"According to GL20, insurers should test all elements of their cybersecurity framework at least on an annual basis (GL20.pdf — chunk 12, [From GL20.pdf — pages 11-13]). This is in line with the NIST Cybersecurity Framework (CSF) ID.IM control, which emphasizes the importance of identifying improvements to organizational cybersecurity risk management processes, procedures, and activities (NIST_CSF ID.IM).
+
+However, it's worth noting that GL20 also allows for more frequent testing, such as annually or upon major changes to their business nature or technologies (GL20.pdf — chunk 18, [From GL20.pdf — page 17]). This flexibility is consistent with the NIST CSF's risk-based approach to cybersecurity risk management (NIST_CSF ID.RA).
+
+In terms of specific testing requirements, GL20 recommends using a combination of methodologies and practices, such as vulnerability assessment, scenario-based testing, and penetration testing (GL20.pdf — chunk 12, [From GL20.pdf — pages 11-13]). This is similar to the PCI DSS requirement for regular testing of systems and networks, including internal and external vulnerability scans at least quarterly and annual internal and external penetration testing of network and application layers (PCI_DSS Req11).
+
+Severity: Medium
+Justification: While GL20 provides a clear requirement for annual testing, it also allows for more frequent testing in certain circumstances. This flexibility may be beneficial for insurers with rapidly changing business environments or technologies.
+
+Remediation: Insurers should establish a regular testing schedule, including annual testing of all elements of their cybersecurity framework, and consider more frequent testing in response to major changes or significant risk events. This should be done in accordance with GL20 and in conjunction with the NIST CSF and PCI DSS requirements.",111.94583780004177,1.0,True,False,
+QA-007,"According to GL20, within what timeframe must an insurer report a relevant incident to the Insurance Authority after detection?",easy,GL20,"According to the provided excerpts from GL20.pdf, an insurer must report a relevant incident to the Insurance Authority (IA) as soon as practicable, and in any event no later than 72 hours from detection. This is mentioned in multiple sections, including:
+
+* [GL20.pdf — chunk 78]: ""Upon the detection of a relevant incident, the insurer should report the incident with the related information to the IA as soon as practicable, and in any event no later than 72 hours from detection.""
+* [GL20.pdf — chunk 13]: ""Upon the detection of a relevant incident, the insurer should report the incident with the related information to the IA as soon as practicable, and in any event no later than 72 hours from detection.""
+
+This requirement is also consistent with the GDPR Article 33, which states that a controller must notify the competent supervisory authority without undue delay and, where feasible, not later than 72 hours after having become aware of a personal data breach.
+
+Severity: Critical
+Justification: Timely incident reporting is crucial to contain and mitigate the impact of a cybersecurity incident, and failure to do so can lead to further damage and reputational loss.
+
+Remediation: Insurers should establish a process to detect and report incidents within the required timeframe, and ensure that all relevant stakeholders are informed and involved in the incident response process.",91.52615239995066,1.0,True,False,
+QA-008,"According to GL20, how often should insurers perform incident response drills at a minimum?",easy,GL20,"According to GL20, insurers should perform incident response drills at least on a yearly basis (see GL20.pdf — chunk 13, page 81, section 9.3). This aligns with the NIST 800-53 IR-2 control, which recommends providing incident response training to system users consistent with assigned roles and responsibilities, including training that is role-based and conducted in line with plans (IR-2).
+
+In this context, incident response drills are a form of training that helps prepare insurers for potential cybersecurity incidents. By performing these drills at least annually, insurers can ensure that their staff is adequately trained and prepared to respond to incidents in a timely and effective manner.
+
+It's worth noting that the CIS Controls also recommend establishing a program to develop and maintain an incident response capability, including policies, plans, procedures, defined roles, training, and communications (CIS-17). This control also emphasizes the importance of regular training and drills to prepare for and respond to cybersecurity incidents.
+
+In terms of the frequency of incident response drills, the NIST 800-53 IR-2 control does not specify a specific frequency, but rather emphasizes the importance of role-based training and conducting training in line with plans. However, the GL20 guideline provides a more specific recommendation of at least yearly incident response drills.
+
+Severity: Medium
+Justification: While the GL20 guideline provides a specific recommendation for the frequency of incident response drills, it is essential to note that this is a general guideline, and the actual frequency of drills may vary depending on the organization's specific needs and risk profile.
+
+Remediation: Insurers should perform incident response drills at least on a yearly basis to ensure that their staff is adequately trained and prepared to respond to cybersecurity incidents. This can be achieved by developing and maintaining an incident response capability, including policies, plans, procedures, defined roles, training, and communications, and by conducting regular training and drills to prepare for and respond to cybersecurity incidents.",111.67572489997838,1.0,True,False,
+QA-009,"According to GL20, what does 'relevant incident' mean?",medium,GL20,"According to the provided excerpts from GL20.pdf, a ""relevant incident"" is defined as a system malfunction or cybersecurity incident that has a severe and widespread impact on an authorized insurer's operations or materially impacts the insurer's service to its existing or potential policy holders.
+
+This definition is consistent with the concept of a ""relevant incident"" in the context of incident response and management, as outlined in various cybersecurity frameworks and standards, such as:
+
+* ISO 27001 (A.5.5) emphasizes the importance of establishing and maintaining appropriate contacts with relevant authorities to facilitate incident handling, legal issues, and coordination.
+* HIPAA (164.308(a)(6)) requires implementing policies and procedures to address security incidents, including identifying and responding to suspected or known security incidents.
+* NIST CSF (RS.MI) highlights the need for activities to prevent the expansion of an event and mitigate its effects.
+
+In terms of severity, I would rate this as a High severity risk, as a relevant incident can have a significant impact on an authorized insurer's operations and service to its policy holders.
+
+Remediation:
+To address this risk, the insurer should:
+
+1. Establish a clear definition of a relevant incident, including the criteria for determining its severity and impact.
+2. Develop and implement incident response and management plans, including procedures for identifying, responding to, and mitigating the effects of relevant incidents.
+3. Ensure that all relevant stakeholders, including employees, customers, and third-party service providers, are aware of the incident response plan and their roles and responsibilities in the event of a relevant incident.
+4. Regularly review and update the incident response plan to ensure it remains effective and relevant.
+
+By taking these steps, the insurer can reduce the risk of a relevant incident and ensure that it is prepared to respond effectively in the event of such an incident.",93.12535570003092,1.0,True,False,
+QA-010,"According to GL20, what are the three main elements of CRAF?",medium,GL20,"According to the provided excerpts from GL20.pdf, the three main elements of CRAF (Cyber Resilience Assessment Framework) are:
+
+(i) Inherent risk assessment: authorized insurers assess the inherent cyber risk exposure of their organizations using a set of risk indicators to determine the overall inherent risk rating of their respective organizations. (Refer to GL20.pdf — page 81)
+
+(ii) Cybersecurity maturity assessment: authorized insurers assess according to the cybersecurity maturity level they are expected to achieve based on their overall inherent risk rating, and compare the cybersecurity maturity level expected of them against their actual cybersecurity maturity based on a set of prescribed control principles. (Refer to GL20.pdf — page 8)
+
+(iii) Protocol on submission to the IA of assessment results and improvement/remedial plan where authorized insurers' actual cybersecurity maturity level falls short of the level expected of them. (Refer to GL20.pdf — page 8)
+
+These three main elements are part of the CRAF, which is a structured assessment framework under which authorized insurers can evaluate their inherent risks and maturity levels of their cyber resilience using a set of risk indicators, control principles, and calculation methodologies. (Refer to GL20.pdf — page 15)
+
+Severity: Medium
+Justification: The three main elements of CRAF are crucial in assessing and improving an insurer's cyber resilience. However, the implementation and effectiveness of these elements may vary depending on the insurer's specific circumstances and the level of effort they put into implementing the CRAF.
+
+Remediation: Insurers should ensure that they have a clear understanding of the three main elements of CRAF and implement them effectively to assess and improve their cyber resilience. This may involve conducting regular risk assessments, implementing appropriate cybersecurity controls, and submitting assessment results and improvement plans to the IA as required.",109.95309949992225,1.0,True,False,
+QA-011,"According to CRAF, within what timeframe must insurers with a low or medium inherent risk rating submit assessment results to the IA from the effective date of CRAF?",medium,GL20,"According to the provided excerpts from GL20.pdf, insurers with a low or medium inherent risk rating must submit assessment results to the IA within 18 months from the effective date of CRAF (Section 1.2.6 Submission Protocol).
+
+This timeframe is specified in the document as follows:
+
+""...insurers with a low or medium inherent risk rating... submit the results of the assessments every three years thereafter.""
+
+However, the initial submission is due within 18 months, as stated:
+
+""...within 12 months (for insurers with a high inherent risk rating) and 18 months (for insurers with a low or medium inherent risk rating) from the effective date of this CRAF.""
+
+Therefore, the correct answer is 18 months, as specified in the CRAF guidelines.
+
+Severity: Medium
+Justification: This is a specific requirement outlined in the CRAF guidelines, and failure to comply may impact the insurer's fitness and properness to operate.
+
+Remediation:
+To ensure compliance, insurers with a low or medium inherent risk rating should submit their assessment results to the IA within 18 months from the effective date of CRAF. This includes providing the results of the inherent risk assessment, cybersecurity maturity assessment, and any relevant documents or information in support of the ratings.
+
+Framework reference: CRAF (Cybersecurity Risk Assessment Framework) guidelines, specifically Section 1.2.6 Submission Protocol.",104.3940808000043,1.0,True,False,
+QA-012,"According to CRAF, what are the 7 domains of the Cybersecurity Maturity Assessment?",medium,GL20,"According to the provided excerpts from GL20.pdf, the 7 domains of the Cybersecurity Maturity Assessment under CRAF are:
+
+1. Governance
+2. Identification
+3. Protection
+4. Detection
+5. Response and Recovery
+6. Situational Awareness
+7. Third Party Risk Management
+
+These domains are mentioned in Chapter 3: Cybersecurity Maturity Assessment (pages 31-37) and Table 6 (page 44) of GL20.pdf.
+
+The CRAF framework is designed to assess an authorized insurer's inherent risks and maturity levels of their cyber resilience using a set of risk indicators, control principles, and calculation methodologies. The 7 domains are spread across various components, and each component has a prescribed set of control principles.
+
+It's worth noting that the CRAF framework is similar to other cybersecurity assessment frameworks, such as the NIST Cybersecurity Framework (CSF), which also has 5 core functions: Identify, Protect, Detect, Respond, and Recover. However, the CRAF framework is tailored to the specific needs of authorized insurers in Hong Kong.
+
+Severity: Informational (The question is seeking information about the CRAF framework and its domains, which is a foundational aspect of the framework.)
+
+Remediation: None required, as the question is seeking information about the CRAF framework. However, if an insurer is implementing the CRAF framework, they should ensure that they understand the 7 domains and their respective components and control principles to effectively assess their cyber resilience.",108.39777309994679,1.0,True,False,
+QA-013,"Under CRAF, which types of authorized insurers are excluded from its application?",medium,GL20,"Based on the provided excerpts from GL20.pdf, under CRAF, the following types of authorized insurers are excluded from its application:
+
+1. Captive insurers (Section 1.2.1 in the CRAF, page 15)
+2. Marine mutual insurers (Section 1.2.1 in the CRAF, page 15)
+3. Lloyd's (Section 1.2.1 in the CRAF, page 15)
+4. Special purpose insurers (Section 1.2.1 in the CRAF, page 15)
+5. Insurers which have ceased insurance underwriting or accepting new insurance business in Hong Kong and are in the course of running off their insurance liabilities (Section 1.2.1 in the CRAF, page 15)
+
+These exclusions are mentioned in Section 3.2 of the Guideline, which states that CRAF applies to all authorized insurers in relation to the insurance business they carry on in or from Hong Kong, except for the above-mentioned types.
+
+This exclusion is relevant to the security controls and risk assessment framework under CRAF, as it affects the scope and applicability of the framework to different types of authorized insurers.
+
+Severity: Informational (This is a general exclusion and does not directly impact the security controls or risk assessment framework under CRAF.)
+
+Remediation: None required, as this is an exclusion under CRAF. However, authorized insurers that are excluded from CRAF should still implement adequate and effective cybersecurity measures to protect their business data and the personal data of their existing or potential policyholders, as required by the Guideline.",101.54823379998561,1.0,True,False,
+QA-014,"According to GL20, what does 'cyber risk' refer to?",medium,GL20,"According to the provided excerpts from GL20.pdf, 'cyber risk' refers to any risks that emanate from the transmission, storage, use, or processing of data transmitted, stored, and retrieved in electronic means, including technology tools and platforms such as computer systems, mobile applications, the internet, and telecommunications networks.
+
+This definition encompasses data breach and leakage, loss of data, physical damage to such data caused by cybersecurity incidents, fraud committed by misuse of and unauthorized access to data, any liability arising from data storage and transmission, and the availability, integrity, and confidentiality of such data.
+
+This definition aligns with the concept of cyber risk as understood in various cybersecurity frameworks and standards, such as the NIST Cybersecurity Framework (CSF), which defines cyber risk as the potential loss or impact to an organization's assets, individuals, or the environment due to the failure of protective measures or the occurrence of a cybersecurity event.
+
+In the context of GL20, this definition is crucial for authorized insurers to understand and manage their cyber risks, as it forms the basis for their cybersecurity strategy and framework.
+
+Severity: Informational (This is a foundational definition that sets the stage for the rest of the guideline.)
+
+Remediation: None required, as this is a definition rather than a control or a recommendation. However, it is essential for authorized insurers to understand and apply this definition to manage their cyber risks effectively.",91.7395652999403,1.0,True,False,
+QA-015,"According to GL20, how often should an insurer review and update its cybersecurity strategy at a minimum?",medium,GL20,"According to GL20, an insurer should review and update its cybersecurity strategy at least on an annual basis, upon the occurrence of cyber incidents to the insurer or major external cyber events which potentially could impact the insurer, or upon the deployment of new systems or major systems changes (GL20.pdf — chunk 9, section 5.4).
+
+This recommendation aligns with the principles of continuous monitoring and risk management, as outlined in various cybersecurity frameworks, such as NIST CSF (GV.OV) and ISO 27001 (A.5.29). These frameworks emphasize the importance of regular review and update of risk management strategies to ensure they remain effective and relevant in the face of changing threats and technologies.
+
+In particular, NIST CSF (GV.OV) recommends that organizations use the results of organization-wide cybersecurity risk management activities to inform, improve, and adjust their risk management strategy. This implies a continuous cycle of risk assessment, strategy development, and review.
+
+Similarly, ISO 27001 (A.5.29) requires organizations to plan for maintaining information security during disruption, which implies a need for regular review and update of risk management strategies to ensure they remain effective.
+
+In terms of specific frequency, GL20 recommends a minimum of annual review and update, which is consistent with the recommendations of other frameworks, such as HIPAA (164.308(a)(1)), which requires covered entities to conduct a risk analysis and risk management on a regular basis.
+
+Severity: Medium
+Justification: While GL20 recommends a minimum of annual review and update, the actual frequency may depend on the specific circumstances and risk profile of the insurer. However, regular review and update are essential to ensure the effectiveness and relevance of the cybersecurity strategy.
+
+Remediation: Insurers should establish a regular review and update process for their cybersecurity strategy, at a minimum on an annual basis, and upon significant changes to their business operations or external cyber risk landscape. This process should involve regular risk assessment, strategy development, and review to ensure the strategy remains effective and relevant.",116.97645339998417,1.0,True,False,
+QA-016,"According to GL20, what is a 'cybersecurity incident'?",medium,GL20,"Based on the provided excerpts from GL20.pdf, a cybersecurity incident is defined as an event that threatens the security of the system of an authorized insurer, which includes:
+
+* Leakage of data in electronic form
+* Denial of service attack
+* Compromise of protected information systems or data assets
+* Malicious destruction or modification of data
+* Abuse of information systems
+* Massive malware infection
+* Website defacement
+* Malicious scripts affecting networked systems
+
+This definition is consistent with the concept of a cybersecurity incident as described in various cybersecurity frameworks, including the NIST Cybersecurity Framework (CSF). Specifically, the NIST CSF defines a cybersecurity incident as ""an occurrence that has a significant, adverse effect on the confidentiality, integrity, or availability of organizational information or systems"" (NIST CSF ID.RA).
+
+In the context of GL20, a cybersecurity incident is considered to have a severe and widespread impact on an authorized insurer's operations or materially impact the insurer's service to its existing or potential policy holders (GL20.pdf, page 81, section (g) ""relevant incident"").
+
+Rating: High
+Justification: A cybersecurity incident has a significant impact on the confidentiality, integrity, or availability of organizational information or systems, which can lead to financial losses, reputational damage, and legal liabilities.
+
+Remediation: Implement a robust incident response plan that includes procedures for identifying, containing, and eradicating cybersecurity incidents, as well as processes for restoring systems and data to their normal operating state. This plan should be regularly tested and updated to ensure its effectiveness. (Refer to NIST CSF 5.1.2 Incident Response and Recovery Preparation)",95.16758670005947,1.0,True,False,
+QA-017,"According to CRAF, which control principle grades is an insurer with a 'Medium' overall inherent risk rating expected to achieve 100% of?",hard,GL20,"Based on the provided excerpts from GL20.pdf and the relevant framework controls, I will answer the client's question.
+
+According to the excerpts from GL20.pdf, an insurer with a 'Medium' overall inherent risk rating is expected to achieve 100% of the control principles of the components of all the 7 domains in both the Baseline and Intermediate grades. (See [From GL20.pdf — page 36])
+
+This is further supported by Table 5 in GL20.pdf, which shows that an insurer with a 'Medium' inherent risk rating is expected to achieve 100% of the control principles of the components of all the 7 domains in both the Baseline and Intermediate grades. (See [GL20.pdf — chunk 43])
+
+Therefore, according to CRAF (Cybersecurity Maturity Assessment Matrix in GL20.pdf), an insurer with a 'Medium' overall inherent risk rating is expected to achieve 100% of the control principles in both the Baseline and Intermediate grades.
+
+Control Principle Grades: Baseline and Intermediate grades.
+
+Severity: High (Critical) 
+Justification: This is a critical requirement for an insurer with a 'Medium' overall inherent risk rating to achieve 100% of the control principles in both the Baseline and Intermediate grades to ensure the confidentiality, integrity, and availability of information.
+
+Remediation: The insurer should review and assess its current cybersecurity controls and implement additional measures to achieve 100% of the control principles in both the Baseline and Intermediate grades. This may include conducting a risk assessment, identifying gaps in controls, and implementing new controls to address these gaps. The insurer should also ensure that its cybersecurity controls are regularly tested, assessed, and evaluated to ensure their effectiveness. (Refer to GDPR Art.32 and NIST_CSF PR.DS for guidance on implementing appropriate technical and organisational measures to ensure a level of security appropriate to the risk.)",111.74332960008178,1.0,True,False,
+QA-018,What are the assessor and validator qualification rules for inherent risk assessment when the insurer's inherent risk rating is medium or high?,hard,GL20,"Based on the provided excerpts from the uploaded document (GL20.pdf) and relevant framework controls, I will address the assessor and validator qualification rules for inherent risk assessment when the insurer's inherent risk rating is medium or high.
+
+According to the document, for an insurer with a medium or high inherent risk rating, the cybersecurity maturity assessment must be conducted by an Assessor who possesses at least one of the prescribed qualifications listed in Annex C (Section 1.2.4 Assessor and Validator Qualifications).
+
+The prescribed qualifications listed in Annex C include:
+
+* ISACA's Certified Information Systems Auditor (CISA)
+* (ISC)2's Certified Information Systems Security Professional (CISSP)
+* ISACA's Certified Information Security Manager (CISM)
+* ISACA's Certified in Risk and Information Systems Control (CRISC)
+* ISACA's Cybersecurity Fundamentals Certificate (CSX-F)
+* China Information Technology Security Evaluation Centre's Certified Information Security Professional – Hong Kong (CISP-HK)
+
+If the assessment is performed by an Internal Staff as the Assessor, the results of the cybersecurity maturity assessment must also be independently validated by a Validator. The Validator must possess at least one of the prescribed qualifications listed in Annex C and must not be an employee of the insurer or a body corporate that belongs to the same group of companies of the insurer.
+
+In terms of framework controls, this requirement aligns with the HIPAA 164.308(a)(1) (HIPAA Security Rule 45 CFR 164.308) standard, which requires implementing policies and procedures to prevent, detect, contain, and correct security violations, including risk analysis and risk management.
+
+Severity: High
+
+Justification: The assessor and validator qualification rules for inherent risk assessment are critical to ensure the accuracy and reliability of the risk assessment results, especially when the insurer's inherent risk rating is medium or high.
+
+Remediation:
+
+1. Ensure that the Assessor possesses at least one of the prescribed qualifications listed in Annex C.
+2. If the assessment is performed by an Internal Staff as the Assessor, ensure that the results are independently validated by a Validator who possesses at least one of the prescribed qualifications listed in Annex C.
+3. Verify that the Validator is not an employee of the insurer or a body corporate that belongs to the same group of companies of the insurer.
+
+Rating: High
+
+This is a critical requirement to ensure the accuracy and reliability of the risk assessment results, especially when the insurer's inherent risk rating is medium or high. Failure to comply with this requirement may lead to inaccurate risk assessment results, which can have significant consequences for the insurer.",126.2067318999907,1.0,True,False,
+QA-019,What sampling period should be covered for the first CRAF assessment and subsequent assessments?,hard,GL20,"Based on the provided excerpts from GL20.pdf and relevant framework controls, I'll address the client's question.
+
+According to GL20.pdf, for the first CRAF assessment, the sampling period should cover at least the preceding 6 months (Chunk 21, Page 19, Section 1.2.5 Sampling). This is to ensure that the assessor has sufficient data to perform both design effectiveness review and operating effectiveness testing of the authorized insurer's cybersecurity controls.
+
+For subsequent assessments, the sampling period should cover at least the preceding 12 months (Chunk 21, Page 19, Section 1.2.5 Sampling). This is to maintain a consistent and robust assessment approach, allowing the assessor to evaluate the effectiveness of the insurer's controls over a longer period.
+
+In terms of framework controls, this sampling period aligns with the risk management principles outlined in HIPAA 164.308(a)(1) and NIST_800-53 RA-3. By conducting regular risk assessments and reviewing system activity, the insurer can identify and mitigate potential risks to the confidentiality, integrity, and availability of ePHI.
+
+Rating: High
+Justification: The sampling period directly impacts the accuracy and effectiveness of the CRAF assessment, which is critical for identifying and mitigating potential risks to the insurer's cybersecurity.
+
+Remediation:
+1. Ensure that the first CRAF assessment covers at least the preceding 6 months.
+2. For subsequent assessments, cover at least the preceding 12 months.
+3. Regularly review and update the risk assessment and management processes to ensure they remain effective and aligned with the CRAF framework.
+
+Note: The client should also consider the requirements outlined in GDPR Art.24 and GDPR Art.25, which emphasize the importance of implementing appropriate technical and organizational measures to ensure data protection and security.",105.3322045999812,1.0,True,False,
+QA-020,What is TIBAS and which insurers must include its findings in CRAF submissions?,hard,GL20,"Based on the provided excerpts from GL20.pdf and the relevant framework controls, I will answer the client's question.
+
+TIBAS stands for Threat Intelligence Based Attack Simulation, which is a requirement for insurers with medium or high inherent risk rating under the Cyber Resilience Assessment Framework (CRAF). 
+
+According to section 5.5 of Domain 5 in Annex B of GL20.pdf, TIBAS is a specific exercise that insurers with medium or high inherent risk rating must conduct to identify gaps in control principles. The findings from this exercise, along with descriptions of the findings and risk ratings, must be included in the CRAF submission.
+
+As per the provided excerpts, insurers with medium or high inherent risk rating must include the findings from TIBAS in their CRAF submissions. This is a requirement to ensure that these insurers are taking adequate and effective cybersecurity measures to mitigate cyber risks.
+
+The relevant framework control for this requirement is the Cyber Resilience Assessment Framework (CRAF) under GL20.pdf, specifically section 5.5 of Domain 5 in Annex B.
+
+Severity: High
+Justification: The inclusion of TIBAS findings in CRAF submissions is a critical requirement for insurers with medium or high inherent risk rating to ensure that they are taking adequate and effective cybersecurity measures to mitigate cyber risks.
+
+Remediation:
+1. Conduct the TIBAS exercise as required under CRAF for insurers with medium or high inherent risk rating.
+2. Document the findings from the TIBAS exercise, including descriptions of the findings and risk ratings.
+3. Include the TIBAS findings in the CRAF submission to the Insurance Authority (IA).
+
+Note: The client should consult the relevant sections of GL20.pdf and CRAF for more information on the requirements and procedures for conducting TIBAS and including its findings in CRAF submissions.",111.70382649998646,1.0,True,False,
