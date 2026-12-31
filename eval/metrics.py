@@ -32,14 +32,35 @@ def point_coverage(answer: str, expected_points: Iterable[str]) -> float:
 
 
 def citation_present(answer: str) -> bool:
-    """Heuristic: does the answer cite a document/framework source?"""
     text = normalize(answer)
+
     patterns = [
-        r"\.pdf", r"\.docx", r"\.txt", r"document", r"according to",
-        r"source", r"reference", r"nist", r"owasp", r"cis", r"mitre",
-        r"cwe-\d+", r"t\d{4}", r"a0\d", r"gl20", r"craf", r"insurance authority",
+        r"\.pdf\s*[—\-]?\s*(chunk|page|section)",
+        r"section\s+\d+(\.\d+)*",
+        r"(gl20|craf).{0,60}(section|§|page|clause|paragraph|chunk)",
+        r"\[(nist|owasp|cis|mitre|gl20|craf)",
+        r"(according to|under|per|as per|referenc(e|ing)).{0,60}(nist|owasp|cis|mitre|pci|iso|hipaa|gdpr|gl20|craf)",
+        r"(nist|owasp|cis|mitre|pci|iso|hipaa|gdpr|gl20|craf).{0,60}(document|guideline|framework|standard|control|requirement|top 10)",
+        r"pci\s*dss\s*req\s*\d+(\.\d+)*",
+        r"mitre\s*att(?:&|a)?ck\s*(t|ta)\d{4}",
+        r"iso\s*/?\s*iec\s*27001|iso\s*27001",
+        r"nist[\s_]*sp[\s_]*800-\d+(\s*rev\.?\s*\d+)?[\s,]*[a-z]{2}-\d+",
+        r"nist[\s_]*800-\d+[\s,]*[a-z]{2}-\d+",
+        r"cis\s*controls?\s*(v?\d+(\.\d+)?)?\s*cis-\d+",
+        r"hipaa\s*\d+(\.\d+)*(\([a-z]\))*",
+        r"gdpr\s*\(?art\.?\s*\d+",
+        r"cwe-\d+",
+        r"owasp\s*top\s*10.{0,30}a\d{2}(:\d{4})?",
+        r"a\d{2}:\d{4}",
     ]
-    return any(re.search(p, text) for p in patterns)
+    if not any(re.search(p, text) for p in patterns):
+        return False
+
+    negative = [
+        "couldn't find", "could not find", "not aware",
+        "not familiar", "unclear", "no information",
+    ]
+    return not any(n in text for n in negative)
 
 
 def looks_like_hallucination(answer: str) -> bool:
